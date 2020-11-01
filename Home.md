@@ -11,6 +11,6 @@ Over utilized devices, such as switches, routers, and firewalls, are designed to
 ## Faulty Devices
 Faulty devices are another problem of network congestion. Imagine a company buy the right equipment for the network, 100mbps capacity device, but the internet is still slow. The company later finds out that only 30mbps is provided to the network. This is something that can be hard to diagnose, since there are many devices that could be causing the problem. 
 
-
+## Summary 
 There are ways to decongest a network, for the oversubscribed issue, more bandwidth can be purchased. Over utilized devices and faulty devices would need to be switched out for higher capacity devices. Security attacks need to be taken care of right away by disconnecting the compromised device/server from the network. 
 
